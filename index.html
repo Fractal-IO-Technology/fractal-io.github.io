@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description"
+        content="Software Factory: diseño, desarrollo y escalado de productos digitales. Web, mobile y sistemas a medida." />
+    <title>Software Factory — Dark</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header class="nav">
+        <div class="navin">
+            <a class="logo" href="#top" aria-label="Home">
+                <span class="mark" aria-hidden="true"></span>
+                <span>JG Studio</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="links" id="navLinks" aria-label="Secciones">
+                <a href="#servicios">Servicios</a>
+                <a href="#proceso">Proceso</a>
+                <a href="#stack">Stack</a>
+                <a href="#casos">Casos</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+
+            <div class="cta">
+                <a class="btn" href="mailto:hello@novaforge.studio?subject=Consulta%20-%20Software%20Factory">Email</a>
+                <a class="btn primary" href="#contacto">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M20 7 10.5 17.5 4 11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                    <span class="btn-text">Agendar llamada</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="wrap" id="top">
+        <!-- HERO -->
+        <section class="hero">
+            <div class="heroGrid">
+                <div class="hcard">
+                    <h1>
+                        Construimos productos digitales <span class="grad">rápidos</span>,
+                        <span class="grad">claros</span> y listos para escalar.
+                    </h1>
+                    <p class="sub">
+                        Somos una <b>software factory</b> enfocada en ejecución: diseño, desarrollo y evolución
+                        continua.
+                        Web, mobile y sistemas a medida con calidad de producto.
+                    </p>
+
+                    <div class="cta" style="justify-content:flex-start; margin-top: 12px;">
+                        <a class="btn primary" href="#contacto">
+                            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                                <path d="m13 6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                            Pedir propuesta
+                        </a>
+                        <button class="btn" id="copyEmailBtn" type="button" title="Copiar email">
+                            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M9 9h10v10H9V9Z" stroke="currentColor" stroke-width="1.8" />
+                                <path d="M5 5h10v10H5V5Z" stroke="currentColor" stroke-width="1.8" />
+                            </svg>
+                            Copiar email <span class="kbd">⌘</span><span class="kbd">C</span>
+                        </button>
+                    </div>
+
+                    <div class="chips" aria-label="Highlights">
+                        <span class="chip">UX/UI + Desarrollo</span>
+                        <span class="chip">Webflow / Next.js</span>
+                        <span class="chip">Mobile (Flutter/iOS)</span>
+                        <span class="chip">MVP → Escala</span>
+                    </div>
+                </div>
+
+                <aside class="panel">
+                    <div class="stat">
+                        <div class="icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path d="M12 2v4M12 18v4M4 12H2M22 12h-2" stroke="currentColor" stroke-width="1.8"
+                                    stroke-linecap="round" />
+                                <path d="M7 7l-2-2M19 19l-2-2M17 7l2-2M5 19l2-2" stroke="currentColor"
+                                    stroke-width="1.8" stroke-linecap="round" />
+                                <path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Z" stroke="currentColor"
+                                    stroke-width="1.8" />
+                            </svg>
+                        </div>
+                        <div>
+                            <b>Entrega rápida</b>
+                            <span>Hitos cortos, feedback semanal, releases continuos.</span>
+                        </div>
+                    </div>
+
+                    <div class="stat">
+                        <div class="icon" aria-hidden="true" style="border-color: rgba(138,124,255,.28)">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path d="M7 7h10v10H7V7Z" stroke="currentColor" stroke-width="1.8" />
+                                <path d="M4 4h16v16H4V4Z" stroke="currentColor" stroke-width="1.8" opacity=".7" />
+                            </svg>
+                        </div>
+                        <div>
+                            <b>Calidad de producto</b>
+                            <span>Arquitectura limpia, performance, accesibilidad y SEO.</span>
+                        </div>
+                    </div>
+
+                    <div class="stat">
+                        <div class="icon" aria-hidden="true" style="border-color: rgba(255,224,138,.30)">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path d="M12 3 2 9l10 6 10-6-10-6Z" stroke="currentColor" stroke-width="1.8"
+                                    stroke-linejoin="round" />
+                                <path d="M2 15l10 6 10-6" stroke="currentColor" stroke-width="1.8"
+                                    stroke-linejoin="round" opacity=".75" />
+                            </svg>
+                        </div>
+                        <div>
+                            <b>Escalable y mantenible</b>
+                            <span>Documentación, handoff y soporte según necesidad.</span>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <div class="secTitle" id="servicios">
+            <h2>Servicios</h2>
+            <span>De 0 a 1 · De 1 a 10 · O mejoras por sprint</span>
+        </div>
+
+        <section class="services">
+            <div class="svc">
+                <h3>Web & Landing Pages</h3>
+                <ul>
+                    <li>Webflow / WordPress / Next.js</li>
+                    <li>SEO on-page y performance (Core Web Vitals)</li>
+                    <li>Integración con analítica, CRM, newsletters</li>
+                </ul>
+            </div>
+            <div class="svc">
+                <h3>Apps Mobile</h3>
+                <ul>
+                    <li>Flutter / iOS (Swift)</li>
+                    <li>Arquitectura limpia, offline-first, push notifications</li>
+                    <li>Release & QA para App Store / Play Store</li>
+                </ul>
+            </div>
+            <div class="svc">
+                <h3>Backend & Integraciones</h3>
+                <ul>
+                    <li>APIs (Node/FastAPI) + DB (Postgres/Mongo)</li>
+                    <li>Automations (Make/Zapier) + Google Sheets</li>
+                    <li>Pagos, auth, email, webhooks</li>
+                </ul>
+            </div>
+            <div class="svc">
+                <h3>UX/UI & Design Systems</h3>
+                <ul>
+                    <li>UI kits, componentes reutilizables</li>
+                    <li>Prototipos, user flows, microcopy</li>
+                    <li>Handoff listo para development</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- PROCESS -->
+        <div class="secTitle" id="proceso">
+            <h2>Proceso</h2>
+            <span>Simple, transparente y medible</span>
+        </div>
+
+        <section class="process">
+            <div class="step">
+                <b>1) Discovery</b>
+                <span>Objetivos, alcance, roadmap y definición de entregables.</span>
+            </div>
+            <div class="step">
+                <b>2) Diseño</b>
+                <span>UI components, prototipo y revisión de experiencia.</span>
+            </div>
+            <div class="step">
+                <b>3) Desarrollo</b>
+                <span>Implementación + integraciones + control de calidad.</span>
+            </div>
+            <div class="step">
+                <b>4) Launch & Growth</b>
+                <span>Deploy, analítica, monitoreo, mejoras incrementales.</span>
+            </div>
+        </section>
+
+        <!-- STACK -->
+        <div class="secTitle" id="stack">
+            <h2>Stack</h2>
+            <span>Tecnología moderna, elegida según el objetivo</span>
+        </div>
+
+        <section class="card">
+            <h2>Herramientas y tecnologías</h2>
+            <p style="margin-bottom: 14px;">Elegimos el stack por impacto (velocidad, costo, escalabilidad y
+                mantenimiento).</p>
+            <div class="stack" aria-label="Stack list">
+                <span class="pill">Webflow</span>
+                <span class="pill">Next.js</span>
+                <span class="pill">React</span>
+                <span class="pill">Flutter</span>
+                <span class="pill">Swift</span>
+                <span class="pill">Node.js</span>
+                <span class="pill">FastAPI</span>
+                <span class="pill">PostgreSQL</span>
+                <span class="pill">MongoDB</span>
+                <span class="pill">Firebase</span>
+                <span class="pill">Google Maps API</span>
+                <span class="pill">Make / Zapier</span>
+            </div>
+        </section>
+
+        <!-- CASES -->
+        <div class="secTitle" id="casos">
+            <h2>Casos típicos</h2>
+            <span>Lo que resolvemos en 2–6 semanas</span>
+        </div>
+
+        <section class="grid3">
+            <article class="card">
+                <h2>Website de marca premium</h2>
+                <p>Diseño + build (Webflow/Next.js), CMS editable, multimedia, forms y animaciones suaves.</p>
+            </article>
+            <article class="card">
+                <h2>MVP funcional</h2>
+                <p>Producto mínimo para validar: auth, CRUD, pagos/integraciones y analítica.</p>
+            </article>
+            <article class="card">
+                <h2>Integraciones</h2>
+                <p>Integraciones con CRM, newsletters, pagos, auth, webhooks, etc.</p>
+            </article>
+        </section>
+
+        <!-- CTA / CONTACT -->
+        <section class="ctaBand" id="contacto" style="margin-top: 20px;">
+            <div style="min-width: 260px; flex: 1;">
+                <b style="font-size: 16px;">¿Querés una propuesta en 48 hs?</b>
+                <p>Contanos qué querés construir. Respondemos con alcance, timeline y presupuesto.</p>
+            </div>
+
+            <form id="leadForm" style="flex: 1.2; min-width: 280px;">
+                <div class="formRow">
+                    <div>
+                        <label class="muted2" for="name">Nombre</label>
+                        <input id="name" name="name" placeholder="Tu nombre" autocomplete="name" required />
+                    </div>
+                    <div>
+                        <label class="muted2" for="email">Email</label>
+                        <input id="email" name="email" type="email" placeholder="tu@email.com" autocomplete="email"
+                            required />
+                    </div>
+                </div>
+                <div style="margin-top: 10px;">
+                    <label class="muted2" for="msg">¿Qué necesitás?</label>
+                    <textarea id="msg" name="message" placeholder="Ej: Sitio Web, mapa, catálogo, app, integraciones…"
+                        required></textarea>
+                </div>
+
+                <div class="cta" style="justify-content:flex-start; margin-top: 10px;">
+                    <button class="btn primary" type="submit">
+                        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M22 2 11 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path d="M22 2 15 22l-4-9-9-4 20-7Z" stroke="currentColor" stroke-width="1.8"
+                                stroke-linejoin="round" />
+                        </svg>
+                        Enviar
+                    </button>
+
+                    <a class="btn"
+                        href="mailto:jonatan_gonzalez@me.com?subject=Consulta%20-%20Software%20Factory&body=Hola%2C%20quiero%20una%20propuesta.%0A%0AProyecto%3A%20%0ATimeline%3A%20%0APresupuesto%3A%20">
+                        Email directo
+                    </a>
+                </div>
+
+            </form>
+        </section>
+
+        <footer>
+            <div>© <span id="year"></span> NovaForge Studio · Software Factory</div>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+                <a class="btn" href="#"
+                    onclick="toast('Listo. Copiá el link y compartilo.'); return false;">Compartir</a>
+                <a class="btn" href="#top">Volver arriba ↑</a>
+            </div>
+        </footer>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">
+        <div class="mark" style="width:28px;height:28px;border-radius:10px;"></div>
+        <div>
+            <b id="toastTitle">Listo</b>
+            <small id="toastMsg">Acción completada.</small>
+        </div>
+    </div>
+
+    <script>
+        // year
+        document.getElementById("year").textContent = new Date().getFullYear();
+
+        // small toast
+        const toastEl = document.getElementById("toast");
+        const toastTitle = document.getElementById("toastTitle");
+        const toastMsg = document.getElementById("toastMsg");
+        let toastT;
+
+        function toast(message, title = "Hecho") {
+            clearTimeout(toastT);
+            toastTitle.textContent = title;
+            toastMsg.textContent = message;
+            toastEl.classList.add("show");
+            toastT = setTimeout(() => toastEl.classList.remove("show"), 2400);
+        }
+
+        // copy email
+        const EMAIL = "hello@novaforge.studio";
+        document.getElementById("copyEmailBtn").addEventListener("click", async () => {
+            try {
+                await navigator.clipboard.writeText(EMAIL);
+                toast("Email copiado: " + EMAIL, "Copiado");
+            } catch (e) {
+                toast("Tu navegador no permitió copiar. Email: " + EMAIL, "Info");
+            }
+        });
+
+        // form submit
+        // form submit - sends email via mailto
+        document.getElementById("leadForm").addEventListener("submit", (e) => {
+            e.preventDefault();
+            const form = e.target;
+            const name = document.getElementById("name").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const message = document.getElementById("msg").value.trim();
+
+            const subject = encodeURIComponent("Nueva consulta desde el sitio web");
+            const body = encodeURIComponent(
+                `Nombre: ${name}\n` +
+                `Email: ${email}\n\n` +
+                `Mensaje:\n${message}`
+            );
+
+            const mailtoLink = `mailto:jonatan_gonzalez@me.com?subject=${subject}&body=${body}`;
+            window.location.href = mailtoLink;
+
+            toast("Se abrió tu cliente de email. Completa el envío desde allí.", "Email preparado");
+            form.reset();
+        });
+
+        // mobile menu toggle
+        const menuToggle = document.getElementById("menuToggle");
+        const navLinks = document.getElementById("navLinks");
+        const ctaButtons = document.querySelector(".cta");
+
+        function closeMenu() {
+            navLinks.classList.remove("active");
+            ctaButtons.classList.remove("active");
+            menuToggle.classList.remove("active");
+            menuToggle.setAttribute("aria-expanded", "false");
+            document.body.classList.remove("menu-open");
+            document.body.style.overflow = "";
+        }
+
+        function openMenu() {
+            navLinks.classList.add("active");
+            ctaButtons.classList.add("active");
+            menuToggle.classList.add("active");
+            menuToggle.setAttribute("aria-expanded", "true");
+            document.body.classList.add("menu-open");
+            document.body.style.overflow = "hidden";
+        }
+
+        menuToggle.addEventListener("click", (e) => {
+            e.stopPropagation();
+            const isExpanded = menuToggle.getAttribute("aria-expanded") === "true";
+            if (isExpanded) {
+                closeMenu();
+            } else {
+                openMenu();
+            }
+        });
+
+        // close menu when clicking on a link
+        navLinks.querySelectorAll("a").forEach(link => {
+            link.addEventListener("click", () => {
+                closeMenu();
+            });
+        });
+
+        // close menu when clicking on CTA buttons
+        ctaButtons.querySelectorAll("a").forEach(btn => {
+            btn.addEventListener("click", () => {
+                closeMenu();
+            });
+        });
+
+        // close menu when clicking on overlay
+        document.addEventListener("click", (e) => {
+            if (navLinks.classList.contains("active") &&
+                !e.target.closest(".links") &&
+                !e.target.closest(".cta") &&
+                !e.target.closest(".menu-toggle")) {
+                closeMenu();
+            }
+        });
+
+        // close menu on escape key
+        document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape" && navLinks.classList.contains("active")) {
+                closeMenu();
+            }
+        });
+    </script>
+</body>
+
+</html>
